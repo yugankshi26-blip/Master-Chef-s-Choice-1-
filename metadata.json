@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Master Chef's Choice",
+  "description": "An AI-powered Indian cooking assistant that provides dynamic recipes with scaled ingredients, step-by-step instructions, and integrated cooking timers.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
