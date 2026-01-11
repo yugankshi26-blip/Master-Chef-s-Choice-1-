@@ -11,50 +11,16 @@ import CookingOverlay from './components/CookingOverlay';
 
 const REGIONAL_DISHES = [
   // North India
-  { name: 'Chicken Butter Maasala', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767815107/chicken_butter_masala.jpg_bwtbvl.png', dietType: 'non-veg', region: 'North' },
+  { name: 'Chicken Butter Masala', img: 'https://images.unsplash.com/photo-1603894527134-f050212886f3?auto=format&fit=crop&q=80&w=600', dietType: 'non-veg', region: 'North' },
   { name: 'Paneer Tikka', img: 'https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&q=80&w=600', dietType: 'veg', region: 'North' },
-  { name: 'Chole Bhature', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767801318/chhole_bhature.jpg_oxplvi.png', dietType: 'veg', region: 'North' },
-  { name: 'Palak Paneer', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767801873/palak_paneer.jpg_ufmppo.jpg', dietType: 'veg', region: 'North' },
-  { name: 'Rajma Chawal', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767801874/rajma_chawal.jpg_wassnn.jpg', dietType: 'veg', region: 'North' },
-  { name: 'Chole Kulche', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812519/73514385_qu3kqu.avif', dietType: 'veg', region: 'North' },
-  { name: 'Dal Makhani', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812518/Dal-Makhani.jpg_wdgcfu.webp', dietType: 'veg', region: 'North' },
-  { name: 'Amritsari Kulcha', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812519/amritsari_kulcha.jpg_j1pybx.jpg', dietType: 'veg', region: 'North' },
-  { name: 'Paneer Butter Masala', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812520/paneer_butter_masala.jpg_jq4sqc.jpg', dietType: 'veg', region: 'North' },
+  { name: 'Dal Makhani', img: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&q=80&w=600', dietType: 'veg', region: 'North' },
   
   // South India
-  { name: 'Masala Dosa', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767801318/masala_dosa.jpg_stru9g.png', dietType: 'veg', region: 'South' },
-  { name: 'Chicken Biriyani', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767815106/Chicken_biriyani.jpg_vli50s.png', dietType: 'non-veg', region: 'South' },
-  { name: 'Idli Sambar', img: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&q=80&w=600', dietType: 'veg', region: 'South' },
-  { name: 'Chicken Chetinad', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767815106/Chicken_chetinad.jpg_pj3net.png', dietType: 'non-veg', region: 'South' },
-  { name: 'Mysore Masala Dosa', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812519/mysore_masala_dosa.jpg_g2cpym.jpg', dietType: 'veg', region: 'South' },
-  { name: 'Uttapam', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812518/uttapam.jpg_ujuvdo.jpg', dietType: 'veg', region: 'South' },
-  { name: 'Ven Pongal', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812517/ven_pongal_d1tncb.jpg', dietType: 'veg', region: 'South' },
-  { name: 'Appam with Stew', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812518/appam_with_stew_g8eo1p.jpg', dietType: 'veg', region: 'South' },
-  { name: 'Kerala Parotta', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812517/Kerala_parotta_gfqveq.jpg', dietType: 'veg', region: 'South' },
-
-  // East India
-  { name: 'Fish curry', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767815105/Fish_curry.jpg_gvehad.jpg', dietType: 'non-veg', region: 'East' },
-  { name: 'Bengali Chingri Malai', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767815105/Bengali_chingri_malai.jpg_xycqcl.jpg', dietType: 'non-veg', region: 'East' },
-  { name: 'Luchi Alur Dom', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767802578/Luchi_alur_dum.jpg_h75vrd.jpg', dietType: 'veg', region: 'East' },
-  { name: 'Veg Momos', img: 'https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?auto=format&fit=crop&q=80&w=600', dietType: 'veg', region: 'East' },
-  { name: 'Chicken Momo', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767815106/chicken_momos.jpg_j60hmd.png', dietType: 'non-veg', region: 'East' },
-  { name: 'Litti Chokha', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812520/litti_chokha.jpg_zscjrs.png', dietType: 'veg', region: 'East' },
-  { name: 'Aloo Posto', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812517/aloo_posto_otonpx.jpg', dietType: 'veg', region: 'East' },
+  { name: 'Masala Dosa', img: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&q=80&w=600', dietType: 'veg', region: 'South' },
+  { name: 'Chicken Biriyani', img: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&q=80&w=600', dietType: 'non-veg', region: 'South' },
 
   // West India
   { name: 'Pav Bhaji', img: 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&q=80&w=600', dietType: 'veg', region: 'West' },
-  { name: 'Dhokla', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767802581/Dhokla.jpg_to9f9x.png', dietType: 'veg', region: 'West' },
-  { name: 'Goan Prawn Curry', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767815104/goan_prawn_curry.jpg_uurpvc.avif', dietType: 'non-veg', region: 'West' },
-  { name: 'Vada Pav', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812517/vada_pav_dgosit.jpg', dietType: 'veg', region: 'West' },
-  { name: 'Misal Pav', img: 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&q=80&w=600', dietType: 'veg', region: 'West' },
-  { name: 'Thepla', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812517/thepla_wjcjqb.jpg', dietType: 'veg', region: 'West' },
-  { name: 'Puran Poli', img: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&q=80&w=600', dietType: 'veg', region: 'West' },
-
-  // North-East India
-  { name: 'Thukpa', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812517/thukpa_cyvjqt.jpg', dietType: 'veg', region: 'North-East' },
-  { name: 'Ema Datshi', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812516/ema_datshi_bbb3f9.jpg', dietType: 'veg', region: 'North-East' },
-  { name: 'Bamboo Shoot Curry', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767812516/bamboo_shoot_curry_pa7d1r.jpg', dietType: 'veg', region: 'North-East' },
-  { name: 'Naga Smoked pork', img: 'https://res.cloudinary.com/dsc2vymmt/image/upload/v1767815105/Naga_smoked_pork.jpg_otxg9h.jpg', dietType: 'non-veg', region: 'North-East' },
 ];
 
 const HEALTH_MENU = [
@@ -62,14 +28,8 @@ const HEALTH_MENU = [
     title: '🔥 Weight Loss', 
     items: [
       { name: 'Moong Dal Chilla', goal: 'weight_loss', desc: 'High Protein & Fiber Pancake' },
-      { name: 'Vegetable Oats Cheela', goal: 'weight_loss', desc: 'Light & High Fiber Pancake' },
       { name: 'Sprouts Salad', goal: 'weight_loss', desc: 'Protein-Rich Raw Snack' },
-      { name: 'Curd Vegetable Bowl', goal: 'weight_loss', desc: 'Refreshing & Low Calorie' },
-      { name: 'Vegetable Clear Soup', goal: 'weight_loss', desc: 'Detoxifying Light Broth' },
-      { name: 'Ragi Dosa', goal: 'weight_loss', desc: 'Calcium & Fiber Rich' },
-      { name: 'Lauki Sabzi', goal: 'weight_loss', desc: 'Extremely Low Calorie Meal' },
-      { name: 'Steamed Idli Sambar', goal: 'weight_loss', desc: 'Light & Easy to Digest' },
-      { name: 'Paneer Veg Stir Fry', goal: 'weight_loss', desc: 'Low Oil High Protein' }
+      { name: 'Ragi Dosa', goal: 'weight_loss', desc: 'Calcium & Fiber Rich' }
     ] 
   },
   { 
@@ -77,13 +37,7 @@ const HEALTH_MENU = [
     items: [
       { name: 'Paneer Makhani', goal: 'weight_gain', desc: 'High Calorie & Protein' },
       { name: 'Paneer Bhurji with Roti', goal: 'weight_gain', desc: 'Protein-Packed Scramble' },
-      { name: 'Peanut Butter Banana Oats', goal: 'weight_gain', desc: 'High Calorie Energy Bowl' },
-      { name: 'Chicken Rice Bowl', goal: 'weight_gain', desc: 'Balanced Muscle Building' },
-      { name: 'Ghee Rice with Dal', goal: 'weight_gain', desc: 'Energy Dense Comfort Food' },
-      { name: 'Banana Almond Milkshake', goal: 'weight_gain', desc: 'Quick Liquid Calories' },
-      { name: 'Rajma Rice (Hearty)', goal: 'weight_gain', desc: 'Fiber & Protein Feast' },
-      { name: 'Paneer Paratha', goal: 'weight_gain', desc: 'Filling Traditional Meal' },
-      { name: 'Dry Fruit Ladoo', goal: 'weight_gain', desc: 'Natural Energy & Fats' }
+      { name: 'Peanut Butter Banana Oats', goal: 'weight_gain', desc: 'High Calorie Energy Bowl' }
     ] 
   },
   { 
@@ -91,9 +45,7 @@ const HEALTH_MENU = [
     items: [
       { name: 'Soya Chunks Stir-fry', goal: 'gym', desc: 'Perfect Post-Workout' },
       { name: 'Boiled Egg Curry', goal: 'gym', desc: 'Muscle Recovery Meal' },
-      { name: 'Grilled Tandoori Chicken', goal: 'gym', desc: 'Pure Lean Protein' },
-      { name: 'Egg White Scramble', goal: 'gym', desc: 'Ultimate Post-Workout' },
-      { name: 'Dal Khichdi (Protein)', goal: 'gym', desc: 'Recovery & Gut Health' }
+      { name: 'Grilled Tandoori Chicken', goal: 'gym', desc: 'Pure Lean Protein' }
     ] 
   }
 ];
@@ -266,11 +218,11 @@ const App: React.FC = () => {
                   type="text"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="E.g. Palak Paneer or Weight loss lunch..."
+                  placeholder="E.g. Masala Dosa or Paneer Tikka..."
                   className="w-full px-10 py-5 rounded-full text-slate-800 shadow-2xl focus:outline-none focus:ring-4 focus:ring-orange-500/50 transition-all text-xl border-none"
                 />
                 <button type="submit" disabled={status === AppStatus.LOADING} className="absolute right-2 top-2 bottom-2 px-10 bg-orange-600 hover:bg-orange-700 text-white rounded-full font-black uppercase tracking-widest transition-all">
-                  {status === AppStatus.LOADING ? 'Mixing...' : 'Search'}
+                  {status === AppStatus.LOADING ? 'Loading...' : 'Search'}
                 </button>
               </form>
             </div>
@@ -370,7 +322,7 @@ const App: React.FC = () => {
                       <h2 className="text-3xl font-black text-slate-800">Regional Specialties</h2>
                       <div className="bg-orange-100 px-4 py-1 rounded-full text-[10px] font-black uppercase tracking-widest text-orange-600">Explore India</div>
                     </div>
-                    <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4">
+                    <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
                       {filteredDishes.map((dish) => (
                         <button key={dish.name} onClick={() => handleSearch(dish.name)} className="group relative h-48 rounded-[2rem] overflow-hidden shadow-lg transition-all hover:-translate-y-2">
                           <img src={dish.img} alt={dish.name} className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
@@ -431,8 +383,8 @@ const App: React.FC = () => {
                     <div className="absolute inset-0 flex items-center justify-center text-3xl">👨‍🍳</div>
                   </div>
                   <div className="space-y-2">
-                    <h4 className="text-2xl font-black text-slate-800">Perfecting the Recipe</h4>
-                    <p className="text-slate-400 font-medium italic animate-pulse">Adjusting for your {fitnessGoal.replace('_', ' ')} goal...</p>
+                    <h4 className="text-2xl font-black text-slate-800">Preparing Your Kitchen</h4>
+                    <p className="text-slate-400 font-medium italic animate-pulse">Checking local database...</p>
                   </div>
                 </div>
               )}
@@ -504,7 +456,7 @@ const App: React.FC = () => {
                     <div className="bg-white p-10 rounded-[3rem] shadow-2xl border border-orange-50">
                       <div className="flex items-center justify-between mb-8">
                         <h3 className="text-2xl font-black text-slate-800">Ingredients</h3>
-                        <div className="px-3 py-1 bg-green-50 text-green-600 rounded-full text-[9px] font-black uppercase tracking-widest">Macro-Aligned</div>
+                        <div className="px-3 py-1 bg-green-50 text-green-600 rounded-full text-[9px] font-black uppercase tracking-widest">Recipe Standard</div>
                       </div>
                       <ul className="space-y-1">
                         {recipe.ingredients.map((ing, idx) => (
